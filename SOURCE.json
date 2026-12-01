@@ -2,14 +2,14 @@
   "schema": "qrscan-glama-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "42d5885f0d8d3aed51f309aa7505a8208a92fc83"
+    "revision": "9936f46aa78273ce182a7e6d33b096c02a309db2"
   },
   "files": {
-    "Dockerfile": "e86367017ca891cb7ecbfa12197ee3b8bc1d07bba50961e07dbb8223e6f29eee",
+    "Dockerfile": "60ea7bde0d08d5086073cd43ed58ab31ee52595c2a28d2c809b9db5baf06f207",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "5057a71faf70641f1db1733eff2265dc5f88035804b197251b2b722427c09653",
+    "README.md": "153b4c092ec206ee4b7a1a092b6f9d97cb03ce979f93fed5152025c96ac765f6",
     "glama.json": "c48d638fb270e1f6b04994a0d8429a2bb481eb347cfaa5193b2658b18aedd05b",
-    "package-lock.json": "e01bb93c1533be1092f8c4edc11bed3f1638d1fabe60eb9350ff4578f6fac79f",
-    "package.json": "4eead834bc2a5ec2df58f78b78370a4b117f39ec4ba7f47502a950dbfbdca613"
+    "package-lock.json": "961a596be73e7fb3cfc4abed1bed6ae6f34750b282155a9baa326fac3ff2e857",
+    "package.json": "2e71ebe4403df042c8950ab6e20838d8a4761d0b86cd2ec572f8ef4b35d69dd2"
   }
 }
