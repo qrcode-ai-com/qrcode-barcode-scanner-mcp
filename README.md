@@ -19,7 +19,7 @@ that reads `mcpServers`:
   "mcpServers": {
     "qrscan": {
       "command": "npx",
-      "args": ["-y", "--ignore-scripts", "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.2"],
+      "args": ["-y", "--ignore-scripts", "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3"],
       "env": { "QRSCAN_MCP_ALLOWED_DIRECTORIES": "/Users/me/Pictures/labels" }
     }
   }
@@ -37,7 +37,7 @@ Then ask, with the path of a picture:
 
 > Read the codes in /Users/me/Pictures/labels/market.jpg.
 
-For this [photo of a market table](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/assets/scenes/market.jpg),
+For this [sample picture of a market table](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/assets/scenes/market.jpg),
 the assistant gets five values from one scan:
 
 ```text
@@ -48,7 +48,7 @@ EAN-13       2400612002405
 Code 128     48120612
 ```
 
-![A green market table photographed from above, with five codes outlined and numbered: a QR code on a pesto tag, a Data Matrix on a red basil card, an Aztec code and a Code 128 on a receipt, and an EAN-13 on a lime sticker. Their five values are listed beside the photo.](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/five-codes-dark.jpg?v=c7f0a8f02ed0)
+![A green market table seen from above, with five codes outlined and numbered: a QR code on a pesto tag, a Data Matrix on a red basil card, an Aztec code and a Code 128 on a receipt, and an EAN-13 on a lime sticker. Their five values are listed beside the picture.](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/five-codes-dark.jpg?v=c7f0a8f02ed0)
 
 Other questions that fit:
 
@@ -84,20 +84,20 @@ and the kind of each code. `complete` is `false` when codes may be missing, and
 code, its place in the picture and, for QR codes, a quality score.
 `profile` chooses the depth: `fast` is the default, `full` searches longer, and
 `frame` is for camera pictures. An empty list is a normal answer, and it is the
-one you get for this photo: there is no code in it.
+one you get for this picture: there is no code in it.
 
 ![A flat white and a croissant on a sunny cafe table, with no code in the picture](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/readme/objects/coffee-without-code.jpg?v=3f8d2d4cf293)
 
 ## Try it on Glama
 
-The container that Glama runs holds the photo above. Call `scan_file` in Glama's
+The container that Glama runs holds the picture above. Call `scan_file` in Glama's
 inspector with this path, and you get the five values:
 
 ```json
 { "path": "/samples/market.jpg" }
 ```
 
-A second photo shows a parcel. Its label has a QR code and the Code 128 barcode
+A second picture shows a parcel. Its label has a QR code and the Code 128 barcode
 `STOCK-4827`: `/samples/parcel.jpg`. Any other path is refused with
 `QRSMCP_PATH_DENIED`: the server reads the folder it was given and nothing else.
 
@@ -191,8 +191,8 @@ To report a problem,
 ## License
 
 The MCP server is under the MIT License. The scanner engine is
-`MIT AND Apache-2.0`: it holds the GS1 Barcode Syntax Dictionary, which is under
-Apache-2.0. npm installs both with their license files.
+`MIT AND Apache-2.0 AND ISC`: it holds the GS1 Barcode Syntax Dictionary, which is under
+Apache-2.0, and a QR code search derived from quirc, under ISC. npm installs both with their license files.
 
 Maintained by **Thibaut Mélen & Nicolas Cella** for [QR Code AI](https://qrcode-ai.com/en-US), a product of
 **SuperNovae Studio**.
